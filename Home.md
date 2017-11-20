@@ -1,6 +1,1 @@
-<ul>
- <li>deiojoid</li>
- <li>deiojoid</li>
- <li>deiojoid</li> <li>deiojoid</li>
-
-</ul>
+Welcome my_page!
